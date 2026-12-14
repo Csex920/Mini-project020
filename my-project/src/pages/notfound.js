@@ -1,12 +1,8 @@
 export function notfoundpage() {
-    document.querySelector('#app').innerHTML = `
-    <section class="flex min-h-[60vh] flex-col items-center justify-center text-center">
-      <h1 class="text-4xl font-bold text-red-700">ไม่พบหน้า</h1>
-      <p class="mt-2 text-stone-600">ขออภัย ไม่พบหน้าที่คุณต้องการ</p>
-      <a href="/"
-         class="mt-6 inline-block rounded-lg bg-amber-800 px-6 py-3 text-white hover:bg-amber-900">
-        กลับหน้าแรก
-      </a>
-    </section>
-  `
+  document.querySelector('#app').innerHTML = `
+    <section class="py-32 text-center">
+      <h1 class="text-5xl font-bold text-flame">404</h1>
+      <p class="mt-4 text-stone-600">ไม่พบหน้าที่ต้องการ</p>
+      <a href="/" class="mt-8 inline-block rounded-lg bg-flame px-6 py-2 font-semibold text-white">กลับหน้าแรก</a>
+    </section>`
 }

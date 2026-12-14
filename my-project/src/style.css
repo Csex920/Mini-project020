@@ -1,9 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-    --color-espresso: #2a1210;
-    --color-roast: #4a2a1f;
-    --color-caramel: #b5651d;
-    --color-crema: #f6efe6;
-    --font-sans: "Prompt", sans-serif;
+  --font-sans: "Prompt", sans-serif;
+  --color-carbon: #16181d;   /* พื้นหลังดำเข้ม (แทน espresso) */
+  --color-flame: #ff6a00;    /* ส้มเน้น (แทน caramel) */
+  --color-steel: #e5e7eb;    /* เทาอ่อน (แทน crema) */
 }

@@ -19,4 +19,17 @@ function render() {
     notfoundpage()
   }
 }
+
+// ดักการคลิกลิงก์ภายในเว็บ ให้เปลี่ยนหน้าโดยไม่โหลดใหม่
+document.addEventListener('click', (e) => {
+  const link = e.target.closest('a[href^="/"]')
+  if (!link) return
+  e.preventDefault()
+  history.pushState({}, '', link.getAttribute('href'))
+  render()
+})
+
+// รองรับปุ่ม Back/Forward ของเบราว์เซอร์
+window.addEventListener('popstate', render)
+
 render()
